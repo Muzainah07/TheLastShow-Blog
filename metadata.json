@@ -1,0 +1,6 @@
+{
+  "name": "The Last Show — Documentary Photography",
+  "description": "An immersive interactive documentary photography publication exploring the fading culture of traditional cinema halls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
